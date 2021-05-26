@@ -1,4 +1,4 @@
-# Synthetic File System Technical Documentation
+
 
 ## Technology stack 
 
