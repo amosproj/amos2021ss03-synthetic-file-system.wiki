@@ -9,12 +9,17 @@ It was clear that we not only want to integrate automated tests, but also to use
 To summarize mentioned technologies which will be used to develop the synthetic file system, please see the table. 
 
 
+
 [[https://github.com/amosproj/amos-ss2021-synthetic-file-system/blob/dev/Deliverables/Capture1.PNG]]
+
+
 
 ## Software architecture 
 
 The Synthetic File System can be browsed as a normal file system. For example a command like “ls” only involves metadata so the Metadata-Module queries the relevant data from the Metadatahub and displays it in regular files and folders. If the user wants to access such data for example with “open” the Data-Module fetches the data from the data storage. 
 Even though the data is stored in different file systems and object stores, they get exposed to the user in a unified way. Which means that the Synthetic File System displays the different data formats under a shared/ common namespace. 
+
+
 
 [[https://github.com/amosproj/amos-ss2021-synthetic-file-system/blob/dev/Deliverables/Capture2.PNG]]
 
