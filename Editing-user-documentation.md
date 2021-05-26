@@ -1,107 +1,56 @@
- [1 Introduction](#1-introduction)
-  * [1.1 Scope and Purpose](#11-scope-and-purpose)
-- [2 Process Overview](#2-process-overview)
-  * [2.1 Software tools requirements](#21-software-tools-requirements)
-  * [2.2 Running the code](#22-running-the-code)
-    + [2.2.1 Running Backend code](#221-running-backend-code)
-    + [2.2.2 Running Frontend Code](#222-running-frontend-code)
-- [3 Workflow](#3-workflow)
-  * [3.1 Choosing products from categories](#31-choosing-products-from-categories)
-  * [3.2 Comparing models of a product](#32-comparing-models-of-a-product)
+# Synthetic File System User Documentation
+
+In this user document, you will learn how to use the synthetic file system quickly and professionally to obtain the relevant information from the metadata extracted from different sources of files. In this chapter, you will learn how to install the synthetic file system.
+
+Prerequisites 
+To work with the synthetic file system, the following programs are required:
+
+• git 
+• docker 
+• docker-compose 
+• Metadata-Hub 
+To download and set up docker and docker-compose, you can visit the website: https://docs.docker.com/docker/ and follow the instructions there if you intend to launch synthetic file system in a docker container. If you prefer to install the synthetic file system directly on your computer, you can leave out both docker and docker-compose.
+Installation 
+1. Clone the repository amos-ss2021-synthetic-file-system"from github. You can do this by using this command line: 
+git clone https://github.com/amosproj/amos-ss2021-synthetic-file-system.git 
+2. Build the container for synthetic file system. You can do this by using the following command lines: 
+cd amos-ss2021-synthetic-file-system 
+docker-compose up --build 
+3. Run the container for synthetic file system. You can do this by using this command line: 
+docker-compose up 
+
+Then you can connect to docker with this command line: 
+docker exec -it synthetic-file-system tmux 
+(Note that tmux can be replaced by a different shell such as zsh or bash.)
+4. The synthetic file system is mounted under the ∼/fuse_mount folder in the Home directory. 
+Create this folder by using this command line: 
+mkdir ~/fuse_mount 
 
 
-# 1 Synthetic File System User Documentation
-                        
-## 1.1 Getting Started
-Carbon footprint is a research subject that is active in recent years.  The goal of this project is to furnish support to our users by providing a tool for them to visualize their solutions and to help them speed up their business while meeting global challenges such as urbanization, demographic change, climate change, and resource scarcity.
+Usage 
 
-This document helps to run and navigate through the application.
+In this chapter you will learn the basic functionalities of the synthetic file system in order to work with it effectively. 
+Basics 
+The synthetic file system pulls metadata from a running Metadata-Hub service. You can run the synthetic file system by running this command line: 
+./mount.sh 
+This mounts the virtual file system at ∼/fuse_mount. 
+Note that the current terminal is blocked when you run the synthetic file system with docker. You can open a new terminal on the host and connect it back to docker by applying this command line: 
+docker exec -it synthetic-file-system tmux 
+You can also use tmux in docker to open a new terminal by typing: ctrl+b and ctrl+%. For more information, see the tmux documentation on this website: https://github.com/tmux/tmux/wiki 
+What shall be displayed in the synthetic file system? 
+When the synthetic file system is started, it looks into the con fig/config.cfg configuration file in the repository and reads the filters listed there. These filters will be applied when the metadata is retrieved from the Metadata-Hub. 
+The filters are defined as a list of triplets, where the first element of each triplet specifies the name of the metadata that the filter ought to use, the second is the corresponding value and the third is the relation which specifies how values are compared. 
+For example, to tell the synthetic file system to display only all ".jpg" files with an image height greater than 500, a triplet looks like this: 
+[FILTER] 
+filters = [ 
+["FileName", "*.jpeg", "EQUAL"] , 
+["ImageHeight", "500", "GREATER"], 
+] 
 
+To determine what is displayed in the synthetic file system, the filters can be configured either before the  program is started or during program runtime. If the filters are reconfigured during the runtime, they are automatically updated. However, to enable this dynamic behavior, you must properly open, write, and close the configuration file. Note that pressing ctrl+s does not always work and that you should press :wq or :x, when using the VIM text-editor. 
+How to browse the synthetic file system? 
+You can traverse the synthetic file system via a terminal. You can also traverse the file system using any file browser, such as nautilus. The docker container of the synthetic file system is configured to support X-forwarding, therefore any UI program opened on docker is forwarded to the host. When you run the synthetic file system with docker, you can browse it by running this command line: 
+nautilus 
+As with displaying files in any file system, you can double click the file or open it with any program. 
 
-# 2 Process Overview
-## 2.1 Software tools requirements
-
-Frontend Tools:
-Visual Studio Code
-Node.js
-npm
-
-Backend Tools:
-Visual Studio
-
-
-## 2.2 Running the code
-
-Import the project code from GitHub repository:
-
-Source:
-HTTPS:
-`https://github.com/amosproj/amos-ss2021-carbon-footprint.git`
-
-SSH:
-`git@github.com:amosproj/amos-ss2021-carbon-footprint.git`
-
-
-
-### 2.2.1 Running Backend code
-* Import the code into the visual studio.
-* Double click on the CarbonFootPrintVisualization.sln in the backend folder to extract the backend code.
-
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Backend%20code%20import.png]]
-
-* Right-click on the backend project and click on Manage User secrets. Which opens Secrets.json add the following and save the file.
-
-{
-"BaseUrl": "https://apps.simapro.com/api/"
-"User": "[insert SimaPro User here]"
-"Password": "[insert SimaPro password here]"
-}
-
-
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/User%20secrets.png]]
-
-* Run the code on the “IIS Express” server.
-
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Backend%20code%20run.png]]
-
-### 2.2.2 Running Frontend Code 
-* Import the code into the visual studio code.
-
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Frontend%20code%20import.png]]
-
-* Open new terminal
-
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Frontend%20code%20running.png]]
-
-* Navigate to the frontend folder and run the following commands.
-  
-npm install
-
-
-npm start
-
-This should build the code and open the project in the browser as shown below.
-(The landing and login page is still under development. The website will redirect to the “My Dashboard” page of the project which is also under development at this point in time.)
-
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Frontend%20page%20load.png]]
-
-Once both the frontend and backend codes are running all the functionalities of the website can be accessed.
-
-
-# 3 Workflow
-## 3.1 Choosing products from categories 
-* Choose the category of product from the side navigation bar. The Products/Services/Solutions under the chosen category can be selected from here.
-
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/product%20categories.png]]
-
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/product%20category%20page.png]]
-
-## 3.2 Comparing models of a product
-
-* The different models of a specific model can be compared using the Details module. The results can be visualized and can be exported as a PDF (work under progress) from here.
-
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Product%20selection.png]]
-
-* Click on “compare” to compare the emissions of the two models. Choose the two models that need to be compared from the drop-down.
-
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Product%20compare.png]]
+                     
