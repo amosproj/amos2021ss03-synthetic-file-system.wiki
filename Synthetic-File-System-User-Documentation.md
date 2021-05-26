@@ -1,4 +1,4 @@
-# Synthetic File System User Documentation
+
 
 In this user document, you will learn how to use the synthetic file system quickly and professionally to obtain the relevant information from the metadata extracted from different sources of files. In this chapter, you will learn how to install the synthetic file system.
 
