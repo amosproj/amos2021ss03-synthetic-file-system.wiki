@@ -5,10 +5,10 @@ In this user document, you will learn how to use the synthetic file system quick
 # Prerequisites 
 To work with the synthetic file system, the following programs are required:
 
-• git 
-• docker 
-• docker-compose 
-• Metadata-Hub 
+* • git 
+* • docker 
+* • docker-compose 
+* • Metadata-Hub 
 To download and set up docker and docker-compose, you can visit the website: https://docs.docker.com/docker/ and follow the instructions there if you intend to launch synthetic file system in a docker container. If you prefer to install the synthetic file system directly on your computer, you can leave out both docker and docker-compose.
 # Installation 
 1. Clone the repository amos-ss2021-synthetic-file-system"from github. You can do this by using this command line: 
