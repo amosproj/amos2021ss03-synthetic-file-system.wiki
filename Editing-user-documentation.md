@@ -10,8 +10,9 @@
   * [3.2 Comparing models of a product](#32-comparing-models-of-a-product)
 
 
-# 1 Introduction
-## 1.1 Scope and Purpose
+# 1 Synthetic File System User Documentation
+                        
+## 1.1 Getting Started
 Carbon footprint is a research subject that is active in recent years.  The goal of this project is to furnish support to our users by providing a tool for them to visualize their solutions and to help them speed up their business while meeting global challenges such as urbanization, demographic change, climate change, and resource scarcity.
 
 This document helps to run and navigate through the application.
