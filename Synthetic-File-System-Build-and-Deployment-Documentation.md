@@ -1,4 +1,4 @@
-# Synthetic File System Build and Deployment Documentation
+
               
 ## Build and Deployment Processes
 To avoid data loss and failures, and thus user dissatisfaction, the software must be properly built and deployed.
