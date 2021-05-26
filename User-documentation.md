@@ -28,7 +28,7 @@ Create this folder by using this command line:
 mkdir ~/fuse_mount 
 
 
-# Usage 
+## Usage 
 
 In this chapter you will learn the basic functionalities of the synthetic file system in order to work with it effectively. 
 
