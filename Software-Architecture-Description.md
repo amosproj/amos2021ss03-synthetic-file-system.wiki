@@ -1,7 +1,7 @@
 Run-time Components
 
 
-[[https://github.com/amosproj/amos-ss2021-synthetic-file-system/blob/dev/Deliverables/Capture2.PNG]]
+[[https://github.com/amosproj/amos-ss2021-synthetic-file-system/blob/dev/Deliverables/Capture4.png]]
 
 
 The Synthetic File System can be browsed like a normal file system. For example a command like “ls” only involves metadata so the Metadata-Module queries the relevant data from the Metadata-Hub and displays it in regular files and folder. If the user wants to access such data for example with “open” the Data-Module fetches the data from the data storage.
@@ -24,6 +24,6 @@ It was clear that we not only wanted to integrate automated tests, but also to u
 While pytest is more popular than unittest, we use unittest, because most of the time it is the first testing framework someone learns when learning python.
 
 
-[[https://github.com/amosproj/amos-ss2021-synthetic-file-system/blob/dev/Deliverables/Capture1.PNG]]
+[[https://github.com/amosproj/amos-ss2021-synthetic-file-system/blob/dev/Deliverables/Capture3.png]]
 
 
