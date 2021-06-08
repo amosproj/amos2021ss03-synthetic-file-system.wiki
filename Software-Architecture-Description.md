@@ -24,19 +24,6 @@ It was clear that we not only wanted to integrate automated tests, but also to u
 While pytest is more popular than unittest, we use unittest, because most of the time it is the first testing framework someone learns when learning python.
 
 
-
-Development (internal)	
-
-Version Control	        Git
-Source Code Hosting	GitHub
-Testing Framework	Unittest (Python)
-	
-Deployment	        Docker
-	
-Product / Prototype	
-Programming language	Python
-Databases	        PostgreSQL
-DB-Query language	GraphQL
-Metadata generation	Metadata-Hub
+[[https://github.com/amosproj/amos-ss2021-synthetic-file-system/blob/dev/Deliverables/Capture1.PNG]]
 
 
