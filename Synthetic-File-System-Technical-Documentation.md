@@ -10,7 +10,7 @@ To summarize mentioned technologies which will be used to develop the synthetic 
 
 
 
-[[https://github.com/amosproj/amos-ss2021-synthetic-file-system/blob/dev/Deliverables/Capture1.PNG]]
+[[https://github.com/amosproj/amos-ss2021-synthetic-file-system/blob/main/Deliverables/wiki_images/list_of_relevant_technologies.png]]
 
 
 
