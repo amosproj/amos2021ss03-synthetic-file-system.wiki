@@ -21,5 +21,5 @@ Even though the data is stored in different file systems and object stores, they
 
 
 
-[[https://github.com/amosproj/amos-ss2021-synthetic-file-system/blob/dev/Deliverables/Capture2.PNG]]
+[[https://github.com/amosproj/amos-ss2021-synthetic-file-system/blob/main/Deliverables/wiki_images/runtime_components.png]]
 
