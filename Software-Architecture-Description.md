@@ -1,7 +1,7 @@
 Run-time Components
 
 
-[[https://github.com/amosproj/amos-ss2021-synthetic-file-system/blob/dev/Deliverables/wiki_images/Software_Architecture.jpeg]]
+[[https://github.com/amosproj/amos-ss2021-synthetic-file-system/blob/main/Deliverables/wiki_images/Software_Architecture.jpeg]]
 
 
 The Synthetic File System can be browsed like a normal file system. For example a command like “ls” only involves metadata so the Metadata-Module queries the relevant data from the Metadata-Hub and displays it in regular files and folder. If the user wants to access such data for example with “open” the Data-Module fetches the data from the data storage.
