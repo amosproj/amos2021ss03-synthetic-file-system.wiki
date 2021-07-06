@@ -1,4 +1,4 @@
-Run-time Components
+## Run-time Components
 
 
 [[https://github.com/amosproj/amos-ss2021-synthetic-file-system/blob/main/Deliverables/wiki_images/Software_Architecture.jpeg]]
@@ -9,13 +9,13 @@ Even though the data is stored in different file systems and object stores, they
 
 
 
-Code components
+## Code components
 
 At this stage, the software is not yet developed to the point where the code components can be determined. This will be submitted as soon as possible to give an overview of the code components.
 
 
 
-Technology stack
+## Technology stack
 
 To be independent of a specific platform and to make sure that every team member has the same run-time environment, we decided to use docker.
 The choice of programming language is not fixed, but since the team members have different backgrounds and the focus from the industry partners is prototyping, we decided on python.
