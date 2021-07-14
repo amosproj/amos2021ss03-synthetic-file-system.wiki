@@ -1,6 +1,5 @@
 ## Run-time Components
 
-[[https://github.com/amosproj/amos-ss2021-synthetic-file-system/blob/main/Deliverables/wiki_images/Software_Architecture.jpeg|alt=octocat]]
 
 
 
